@@ -29,4 +29,5 @@ palette, start again from the beginning.
 
 ##Environment Variables
 * `DEBUG_FD` - a numeric value indicating the file descriptor to use for output.  If 1 then we write to the process stdout stream, if 2 then we write to the process stderr stream if otherwise, we create a new output stream.
+* `DEBUG` - A comma separated list of namespaces to include in the output.  If the environment variable is not defined or empty then no debug is written.  If the variable contains "*" then all namespaces are included except those that are then listed with `-<namespace>` which removes them.  If the variables contains a named "namespace" then that named namespace is included.
 
